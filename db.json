@@ -1,0 +1,10 @@
+{
+  "empresas": [
+    { "id": "1", "nombre": "TerraB", "rubro": "Construcción" },
+    { "id": "2", "nombre": "EcoSol", "rubro": "Energía solar" }
+  ],
+  "productos": [
+    { "id": "1", "nombre": "Ladrillo ecológico", "precio": 150 },
+    { "id": "2", "nombre": "Panel solar", "precio": 3000 }
+  ]
+}

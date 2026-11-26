@@ -1,0 +1,57 @@
+{
+  "autos": [
+    {
+      "id": "Abc132",
+      "patente": "ABC123",
+      "modelo": "Toyota Corolla",
+      "Detalles": {
+        "anio": 2020,
+        "nivel_de_falla": "Leve"
+      },
+      "Repuestos_necesarios": [
+        "Pastillas de freno"
+      ]
+    },
+    {
+      "id": "Def456",
+      "patente": "DEF456",
+      "modelo": "Honda Civic",
+      "Detalles": {
+        "anio": 2019,
+        "nivel_de_falla": "Grave"
+      },
+      "Repuestos_necesarios": [
+        "Filtro de aceite"
+      ]
+    },
+    {
+      "id": "ZcVScBuHuOA",
+      "patente": "AI234ZO",
+      "modelo": "Fiat Uno",
+      "Detalles": {
+        "anio": 2026,
+        "nivel_de_falla": "Leve"
+      },
+      "Repuestos_necesarios": [
+        "Disco de Freno"
+      ]
+    }
+  ],
+  "mecanicos": [
+    {
+      "id": "1",
+      "nombre": "Juan Pérez",
+      "especialidad": "Mecánico General"
+    },
+    {
+      "id": "2",
+      "nombre": "María López",
+      "especialidad": "Electricista Automotriz"
+    },
+    {
+      "id": "3",
+      "nombre": "Carlos Rodríguez",
+      "especialidad": "Técnico de Diagnóstico"
+    }
+  ]
+}

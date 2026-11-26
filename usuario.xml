@@ -1,0 +1,18 @@
+<usuarios>
+    <persona1>
+        <nombre>Juan</nombre>
+        <apellido>Pérez</apellido>
+        <correo>juan.perez@example.com</correo>
+        
+    </persona1>
+    <persona2>
+        <nombre>Carlos</nombre>
+        <apellido>Gomez</apellido>
+        <correo>carlos.gomez@example.com</correo>
+    </persona2>
+</usuarios>
+
+
+
+
+

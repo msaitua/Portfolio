@@ -1,0 +1,8 @@
+1 - instalar postman en la pc
+2 - instalar nodejs en la pc
+3 - abrir terminal en vscode
+4 - node -v (para ver la version de node)
+5 - npm - o npm.cmd -v
+6 - npm install -g json-server (instalar json server)
+7 - npx json-server --watch usuario.json --port 3000 (api publica en http://localhost:3000/usuarios)
+7.1 - si da erorr de permisos ejectuar Set-ExecutionPolicy RemoteSigned -Scope CurrentUser

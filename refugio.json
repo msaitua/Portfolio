@@ -1,0 +1,73 @@
+{
+  "mascotas": [
+    {
+      "id": "1",
+      "nombre": "Max",
+      "especie": "Perro",
+      "salud": {
+        "vacunado": true
+      },
+      "cuidados_especiales": [
+        "Paseos largos",
+        "Alimento medicado"
+      ]
+    },
+    {
+      "id": "2",
+      "nombre": "Luna",
+      "especie": "Gato",
+      "salud": {
+        "edad": 3,
+        "vacunado": false,
+        "peso": 4
+      },
+      "cuidados_especiales": [
+        "Cepillado diario"
+      ]
+    },
+    {
+      "id": "mMzDbW08puA",
+      "nombre": "Ciro",
+      "especie": "Gato",
+      "salud": {
+        "edad": 2,
+        "vacunado": true,
+        "peso": 4
+      },
+      "cuidados_especiales": [
+        ""
+      ]
+    },
+    {
+      "id": "V-4wZamdd8E",
+      "nombre": "Toby",
+      "especie": "Perro",
+      "salud": {
+        "edad": 2,
+        "vacunado": true,
+        "peso": 4
+      },
+      "cuidados_especiales": [
+        ""
+      ]
+    }
+  ],
+  "voluntarios": [
+    {
+      "dias_disponibles": [
+        "Lunes",
+        "Viernes"
+      ],
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "Carlos López",
+      "dias_disponibles": [
+        "Martes",
+        "Jueves",
+        "Sábado"
+      ]
+    }
+  ]
+}
