@@ -1,0 +1,38 @@
+- enlazar carpeta en github con git
+--una sola vez por proyecto
+git init (en la carpeta .git para controlar)
+
+- autenticarte 
+--configurar nombre de usuario
+git config --global user.name "Mariano Saitua"
+
+git config user.name
+
+--configurar correo
+git config --global user.email "marianosaitua@gmail.com"
+
+git config user.
+
+-enlazarlo con github
+--asignarle el repositorio de github
+git remote add origin https://github.com/msaitua/Portfolio.git
+--eliminar el repositorio
+git remote remove origin
+--ver a que repositorio esta enlazado
+git remote -v
+
+- siglas de explorador de archivos
+U - archivos sin seguimiento
+A - añadido
+
+-comandos mas usados
+--git add (guardar este archivo )
+---git add usuario.xml --- solo un archivo
+---git add . --- todos los archivos
+
+--git commit -m  (check list)
+---git commit -m "PRIMERA CARGA"
+
+--git push (subi los archivos a la nube)
+---git push origin main
+
